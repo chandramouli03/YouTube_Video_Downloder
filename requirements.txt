@@ -1,0 +1,16 @@
+## Features
+- Download videos in 720p with audio merged
+- Tkinter-based GUI for easy interaction
+- Error handling for invalid links
+- Uses [PyTube]library
+
+## Tech Stack
+- Python
+- Tkinter
+- PyTube
+
+Install required dependencies:
+-- pip install pytubefix
+
+Run the application:
+-- python main.py
